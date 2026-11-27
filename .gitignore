@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Environment Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Local Databases
+*.db
+backend/*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Uploaded Vault Media
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+*.log
+backend/*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android Build & Local Configuration
+android/.gradle/
+android/local.properties
+android/*/build/
+android/build/
+android/.idea/
+android/*.iml
+android/app/*.iml
+*.keystore
+*.jks
+
+# Scratch test files
+scratch/
+scratch/*.pdf
+scratch/*.xlsx
+scratch/__pycache__/
+
+# AI agent scaffolding (not part of project)
+.agent/
+.agents/
+.gsd/
+.gemini/
+adapters/
+scripts/
+model_capabilities.yaml
+GSD-STYLE.md
+PROJECT_RULES.md
+generate_assets_img.py
